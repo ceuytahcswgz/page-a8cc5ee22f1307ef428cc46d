@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "22d0711c312a528239f5bbce",
+  "owner": "ceuytahcswgz",
+  "repo": "page-a8cc5ee22f1307ef428cc46d",
+  "title": "BH专线版",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a8cc5ee22f1307ef428cc46d",
+      "a": "BH专线版",
+      "b": "2027官方最新地址导航",
+      "entity": "BH专线版",
+      "brand": "BH专线版",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "aaa51f9ccfbeae18b92ae5ccd95fc4faa2295dc2acf98951b6bfa9caf2fa04d7",
+      "content": {
+        "primary_entity": "BH专线版",
+        "keyword1": "BH专线版",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择客户端并导入订阅，Windows、macOS、Android、iOS 与路由器各有对应配置方式。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐并完成订阅配置，即可开启稳定连接。",
+          "AI_CLOSING_TITLE": "让 BH专线版 适配日常网络",
+          "AI_DESCRIPTION": "，支持 Windows、macOS、Android、iOS 与路由器等常见设备，按系统选择客户端并导入订阅即可使用。套餐分基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850，流量与设备数随档位提升，旗舰版含 IPLC 专线游戏加速优化，团队版提供 VIP 高带宽节点与企业定制路由。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路类型三个角度比较，快速匹配适合的档位。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备。",
+          "AI_FEATURE_TEXT_2": "旗舰版与团队版提供更丰富的节点池，其中旗舰版侧重 IPLC 专线游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省；基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "流量与设备",
+          "AI_FEATURE_TITLE_2": "线路与加速",
+          "AI_FEATURE_TITLE_3": "计费周期",
+          "AI_GUIDE_INTRO": "先确定设备与用量，再对照档位开通订阅，最后按客户端文档完成导入。",
+          "AI_GUIDE_TITLE": "选择与配置步骤",
+          "AI_HERO_INTRO": "BH专线版面向多设备用户，提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台，旗舰版含 IPLC 专线游戏加速优化。",
+          "AI_HERO_SUBTITLE": "多设备订阅，按需选择档位",
+          "AI_HIGHLIGHT_1": "三档订阅覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 游戏加速",
+          "AI_HIGHLIGHT_3": "年付可享更低月均成本",
+          "AI_PLANS_INTRO": "基础版适合 3 台设备以内的轻度使用，旗舰版适合需要流媒体与游戏加速的 5 台设备，团队版适合 20 台设备的企业或小组。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据同时在线设备数与月流量需求，在基础版、旗舰版、团队版之间选择。",
+          "AI_STEP_TEXT_2": "查看所选档位的流量、设备数与节点类型，确认是否满足流媒体或游戏加速要求。",
+          "AI_STEP_TEXT_3": "在对应客户端导入订阅信息，按客户端文档指引完成配置。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "BH专线版多设备订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月15元含100GB流量，旗舰版每月35元含300GB流量，团队版每月85元含1000GB流量。按年付更优惠，基础版150元/年，旗舰版350元/年，团队版850元/年。",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备，旗舰版支持5台设备，团队版支持20台设备同时在线。超出设备数量时，可以在对应设备上使用同一订阅，但建议按常用设备数选择套餐。",
+          "AI_FAQ_ANSWER_3": "旗舰版包含IPLC专线节点，对游戏延迟和实时传输做了优化。普通线路节点也能满足日常浏览和视频需求，可根据对延迟的敏感程度选择。",
+          "AI_FAQ_ANSWER_4": "可以。客户端通常提供订阅地址导入或扫码导入两种方式，在客户端中找到订阅配置入口，粘贴订阅链接后更新即可使用。具体操作可参考对应客户端的文档。",
+          "AI_FAQ_ANSWER_5": "选择套餐后完成付费，将订阅导入所选客户端，在设备上连接节点即可使用。不同客户端界面略有差异，按文档完成配置即可。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "BH专线版各套餐价格和流量分别是多少？",
+          "AI_FAQ_QUESTION_2": "一个套餐可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "旗舰版和基础版在节点线路方面有什么区别？",
+          "AI_FAQ_QUESTION_4": "订阅可以导入到多个客户端吗？",
+          "AI_FAQ_QUESTION_5": "如何开始使用BH专线版？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "7rif0c.cn",
+    "host": "7rif0c.cn"
+  },
+  "file_hashes": {
+    "index.html": "74834b03b40d97b7cca5721709c287f3df97afb3c99edfaa1e4f05fb2a7dff47",
+    "sitemap.xml": "24a8e9385c0b0f43772ce62beff9a01448d609040d6563176a36ba4763511c29",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "c9f9ce278261bb2f0363252d7428a7714f6fbff131aa21d5479bc612d864cdc9",
+    "robots.txt": "07a9a3cbe77b84f6447fddaf3690e674995a83439d420b707b3f40c9d966fcd7",
+    "ce7f7c2e9b69b25dc8d80f24ed3b744d.txt": "d953f6a463eb96299715b15c277ee3bbad64e9a8b0f302c5f1971c24ef7bd093"
+  },
+  "revision": "5fd49a8959962de02a89e01c6aa205bb3af0f5622e0d37fb11a239670951ecfe"
+}
